@@ -9,6 +9,17 @@ dist/
 build/
 .output/
 .astro/
+.next/
+
+# TypeScript incremental compilation
+*.tsbuildinfo
+
+# Test coverage output
+coverage/
+
+# Local planning documents
+技术方案-志愿者落地页与入门流程.md
+需求文档-志愿者落地页与入门流程.md
 
 # Env
 .env
